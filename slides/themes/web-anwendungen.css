@@ -102,3 +102,11 @@ section.code-split pre {
 section.code-split pre:last-child {
     float: right;
 }
+
+red {
+    color: red;
+}
+
+blue {
+    color: #0066b3;
+}
