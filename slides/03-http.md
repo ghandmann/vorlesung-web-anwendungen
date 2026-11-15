@@ -78,15 +78,15 @@ footer: "Vorlesung Web Anwendungen, Wintersemester 2026/2027"
 # Request-Line & Status-Line
 
 - Request-Line-BNF-Grammatik:
-    - Request-Line = <span style="color: red;">Method</span> SP <span style="color: blue">RequestURI</span> SP <span style="color: green">HTTPVersion</span> CRLF
+    - Request-Line = <red>Method</red> SP <blue>RequestURI</blue> SP <green>HTTPVersion</green> CRLF
 
     Beispiel:
-    <span style="color: red;">GET</span> <span style="color: blue">/</span> <span style="color: green">HTTP/1.1</span>&lt;CRLF&gt;
+    <red>GET</red> <blue>/</blue> <green>HTTP/1.1</green>&lt;CRLF&gt;
 - Status-Line-BNF-Grammatik:
-    - Status-Line = <span style="color: green;">HTTPVersion</span> SP <span style="color: red">StatusCode</span> SP <span style="color: blue">ReasonPhrase</span> CRLF
+    - Status-Line = <green>HTTPVersion</green> SP <red>StatusCode</red> SP <blue>ReasonPhrase</blue> CRLF
 
     Beispiel:
-    <span style="color: green;">HTTP/1.1</span> <span style="color: red">200</span> <span style="color: blue">OK</span> CRLF
+    <green>HTTP/1.1</green> <red>200</red> <blue>OK</blue> CRLF
 
 ---
 

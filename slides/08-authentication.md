@@ -246,15 +246,15 @@ Beispiel:
 # JSON Web Tokens
 
 - Aufbau eines JWT
-    - <span style="color: red">JSON Object Signing and Encryption (JOSE) Header</span>
-    - <span style="color: blue">JSON Web Signature (JWS) Payload</span>
-    - <span style="color: green">JWS Signature</span>
+    - <red>JSON Object Signing and Encryption (JOSE) Header</red>
+    - <blue>JSON Web Signature (JWS) Payload</blue>
+    - <green>JWS Signature</green>
 - Die einzelnen Teile werden base64 encoded und mit einem „.“ (Punkt) als Trennzeichen zusammen gefügt:
-<span style="color: red">EyJ0eXAiOiJKV1QiLA0KICJhbGciOiJIUzI1NiJ9</span>
+<red>EyJ0eXAiOiJKV1QiLA0KICJhbGciOiJIUzI1NiJ9</red>
 .
-<span style="color: blue">eyJpc3MiOiJqb2UiLA0KICJleHAiOjEzMDA4MTkzODAsDQogImh0dHA6Ly9leGFtcGxlLmNvbS9pc19yb290Ijp0cnVlfQ</span>
+<blue>eyJpc3MiOiJqb2UiLA0KICJleHAiOjEzMDA4MTkzODAsDQogImh0dHA6Ly9leGFtcGxlLmNvbS9pc19yb290Ijp0cnVlfQ</blue>
 .
-<span style="color: green">dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk</span>
+<green>dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk</green>
 
 ---
 
