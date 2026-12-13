@@ -144,6 +144,12 @@ sse.addEventListener("message", (e) => {
 ```
 ---
 
+# SSE: Live Beispiel
+
+- Siehe Beispiel unter: `./beispiele/Node.js/Todo-Backend-SSE/`
+
+---
+
 # SSE: Fazit
 
 - Beste Lösung für ein reines "Broadcast" Szenario
