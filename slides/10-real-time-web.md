@@ -55,7 +55,7 @@ footer: "Vorlesung Web Anwendungen, Wintersemester 2026/2027"
 
 ---
 
-# Server-to-Client Kommunkition
+# Server-to-Client Kommunikation
 
 - Im Web gibt es zwei etablierte Wege:
     - Server Send Events (SSE)
@@ -117,7 +117,7 @@ data: { "title": "Lernen", "id": 13, "timestamp": "..." }
 
 # SSE: Client Seite
 
-- Auf Client Seite muss der Client kontinuirlich auf der offenen HTTP Verbindug auf neue Daten warten
+- Auf Client Seite muss der Client kontinuierlich auf der offenen HTTP-Verbindung auf neue Daten warten
     - Ankommende Events werden geparsed
     - Sobald ein Event vollständig gelesen wurde, löst der Browser einen `message`-Event aus
     - Jetzt kann der Client die EventDaten auslesen und in JavaScript verarbeiten
@@ -125,19 +125,19 @@ data: { "title": "Lernen", "id": 13, "timestamp": "..." }
 
 # SSE: Client Seite
 
-Clientseitiges verarbeiten vom Todo-Events
+Clientseitiges Verarbeiten von Todo-Events
 
 ```javascript
 const sse = new EventSource("/events/");
 sse.addEventListener("message", (e) => {
-    const eventtype = e.type;
+    const eventType = e.type;
     const eventData = JSON.parse(e.data);
 
-    if(eventType === "TodoAdded") {
+    if(e.type === "TodoAdded") {
         console.log(`New Todo Added with title ${eventData.title}`);
     }
 
-    if(eventType === "TodoDeleted") {
+    if(e.type === "TodoDeleted") {
         console.log(`Todo with id=${eventData.id} was deleted`);
     }
 });
@@ -166,7 +166,7 @@ sse.addEventListener("message", (e) => {
 
 - Mittels WebSockets wird es möglich, das Client als auch Server spontan in Echtzeit Nachrichten an den jeweils anderen schicken können
 - Dazu wird zunächst eine HTTP-Verbindung aufgebaut über die ein "WebSocket-Handshake" stattfindet
-- Danach existiert zwischen Client und Server eine echte Bidirektionale Socket Verbindung auf der sog. "WebSocket Frames" hin un her geschickt werden
+- Danach existiert zwischen Client und Server eine echte bidirektionale Socket-Verbindung auf der sog. "WebSocket Frames" hin und her geschickt werden
     - KEIN HTTP mehr
 - Spezifiziert in RFC6455 im Dezember 2011
 
@@ -230,7 +230,7 @@ Date: Sun, 26 May 2019 18:04:36 GMT
 - WebSocket Frame Format
     - OPCODE: Text/Binär/Close/Ping/Pong Message
     - Payload Length: Wie viele Bytes kommen im Payload (max 2^15 bit)
-    - Masking Bytes: Bytes zur XOR Maskierung des Payloads um Cache-Poisining-Attacks zu verhindern
+    - Masking Bytes: Bytes zur XOR Maskierung des Payloads um Cache-Poisoning-Attacks zu verhindern
 
 ![center width:800px](./images/websocket-frame-format.png)
 Bildquelle: https://github.com/OpenSuede/Suede/wiki/Websocket-Structure
@@ -248,9 +248,9 @@ Bildquelle: https://github.com/OpenSuede/Suede/wiki/Websocket-Structure
 - Stateless-Konzept von HTTP wird aufgeweicht
     - Dadurch wird LoadBalancing erschwert
     - Problem: TCP/IP-Handover
-    - Besser: HTTP/3 mit QUIC (udp)
-- Wechselnde IP-Adressen
-- Pufferten HTTP-Proxies
+    - Besser: HTTP/3 mit QUIC (UDP)
+- Wechselnde IP-Adressen (z.B. bei Netzwechsel von Mobilgeräten)
+- Puffernde HTTP-Proxies
     - Puffern Daten aus Performance-Gründen
     - Verzögern den Empfang von Neuigkeiten
 
