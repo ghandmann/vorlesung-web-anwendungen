@@ -1,0 +1,102 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 667.5 723" width="667.5" height="723" id="m4509ab__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-group .m-shape{fill:var(--m-group-fill);stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-label{fill:var(--m-group-text)}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-heading{font-size:14px;font-weight:600}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#m4509ab__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-fill:#f8f9fa;--m-group-stroke:#747775;--m-group-text:#1f1f1f;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#m4509ab__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-fill:#2d2e30;--m-group-stroke:#8e918f;--m-group-text:#e3e3e3;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#m4509ab__root .outer-box{fill:var(--m-text);stroke:var(--m-node-stroke);stroke-width:1.75px;fill-opacity:0.06}#m4509ab__root .stadium-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#m4509ab__root .header-text{fill:var(--m-text);font-size:14px;font-weight:600;white-space:pre}#m4509ab__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#m4509ab__root .arrow-line,#m4509ab__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#m4509ab__root .annotation-text{fill:var(--m-text);font-size:12px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#m4509ab__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <defs>
+      <marker id="m4509ab__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node shape outer cluster" id="m4509ab__node__n0" data-role="step">
+      <rect x="40.5" y="92" width="170" height="88" class="m-shape outer-box"/>
+      <text x="121.25" y="125" class="m-label t-heading header-text" text-anchor="middle">Dein Server</text>
+      <text x="121.25" y="147" class="m-label t-heading header-text" text-anchor="middle">(App-Backend)</text>
+    </g>
+    <g class="m-node shape outer cluster" id="m4509ab__node__n1" data-role="step">
+      <rect x="457" y="92" width="170" height="88" class="m-shape outer-box"/>
+      <text x="537.75" y="125" class="m-label t-heading header-text" text-anchor="middle">Zentraler Push-</text>
+      <text x="537.75" y="147" class="m-label t-heading header-text" text-anchor="middle">Service (FCM)</text>
+    </g>
+    <g class="m-group shape outer cluster" id="m4509ab__group__g2" data-role="group">
+      <rect x="15" y="334" width="637.5" height="374" class="m-shape outer-box"/>
+      <text x="329.5" y="378" class="m-label t-heading header-text" text-anchor="middle">SMARTPHONE (z.B. ANDROID)</text>
+      <text x="193.5" y="521" class="m-label t-heading header-text" text-anchor="middle">3. Weckt gezielt</text>
+      <text x="372" y="521" class="m-label t-heading header-text" text-anchor="middle">(Schläft /</text>
+      <text x="576" y="521" class="m-label t-heading header-text" text-anchor="middle">(Schläft /</text>
+      <text x="227.5" y="543" class="m-label t-heading header-text" text-anchor="middle">nur betroffene App</text>
+      <text x="384.75" y="543" class="m-label t-heading header-text" text-anchor="middle">Doze-Modus)</text>
+      <text x="588.75" y="543" class="m-label t-heading header-text" text-anchor="middle">Doze-Modus)</text>
+    </g>
+    <g class="m-node shape outer cluster" id="m4509ab__node__n3" data-role="step">
+      <rect x="40.5" y="422" width="586.5" height="66" class="m-shape outer-box"/>
+      <text x="329.5" y="455" class="m-label t-heading header-text" text-anchor="middle">Betriebssystem / Google Play Services (System-Ebene)</text>
+    </g>
+    <g class="m-node shape outer cluster" id="m4509ab__node__n4" data-role="step">
+      <rect x="40.5" y="576" width="144.5" height="88" class="m-shape outer-box"/>
+      <text x="108.5" y="609" class="m-label t-heading header-text" text-anchor="middle">App A</text>
+      <text x="108.5" y="631" class="m-label t-heading header-text" text-anchor="middle">(Ziel-App)</text>
+    </g>
+    <g class="m-node shape outer cluster" id="m4509ab__node__n5" data-role="step">
+      <rect x="244.5" y="576" width="144.5" height="88" class="m-shape outer-box"/>
+      <text x="312.5" y="609" class="m-label t-heading header-text" text-anchor="middle">App B</text>
+      <text x="312.5" y="631" class="m-label t-heading header-text" text-anchor="middle">(Inaktiv)</text>
+    </g>
+    <g class="m-node shape outer cluster" id="m4509ab__node__n6" data-role="step">
+      <rect x="448.5" y="576" width="144.5" height="88" class="m-shape outer-box"/>
+      <text x="516.5" y="609" class="m-label t-heading header-text" text-anchor="middle">App C</text>
+      <text x="516.5" y="631" class="m-label t-heading header-text" text-anchor="middle">(Inaktiv)</text>
+    </g>
+    <g class="m-node shape inner" id="m4509ab__node__n7" data-role="step">
+      <rect x="396.75" y="269" width="231" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="512.25" y="279" class="m-label t-label label-text" text-anchor="middle">Optimiert für Akku &amp; Netz</text>
+    </g>
+    <g class="m-edge" id="m4509ab__edge__pt__pt__0" data-role="connector">
+      <line x1="19.25" y1="15" x2="648.25" y2="15" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m4509ab__edge__n0__n1__0" data-role="connector">
+      <line x1="210.5" y1="125" x2="455.65" y2="125" class="m-path arrow-line" marker-end="url(#m4509ab__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m4509ab__edge__pt__pt__1" data-role="connector">
+      <line x1="19.25" y1="213" x2="648.25" y2="213" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m4509ab__edge__pt__pt__2" data-role="connector">
+      <line x1="19.25" y1="15" x2="19.25" y2="213" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m4509ab__edge__n3__n4__0" data-role="connector">
+      <line x1="112.75" y1="488" x2="112.75" y2="574.65" class="m-path arrow-line" marker-end="url(#m4509ab__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m4509ab__edge__n3__n5__0" data-role="connector">
+      <line x1="316.75" y1="488" x2="316.75" y2="574.65" class="m-path arrow-line" marker-end="url(#m4509ab__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m4509ab__edge__n3__n6__0" data-role="connector">
+      <line x1="520.75" y1="488" x2="520.75" y2="574.65" class="m-path arrow-line" marker-end="url(#m4509ab__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m4509ab__edge__n1__a3__0" data-role="connector">
+      <line x1="537.75" y1="180" x2="537.75" y2="249.6" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m4509ab__edge__n7__a3__0" data-role="connector">
+      <line x1="537.75" y1="264.4" x2="537.75" y2="269" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m4509ab__edge__n7__n3__0" data-role="connector">
+      <line x1="537.75" y1="289" x2="537.75" y2="332.65" class="m-path arrow-line" marker-end="url(#m4509ab__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m4509ab__edge__pt__pt__3" data-role="connector">
+      <line x1="648.25" y1="15" x2="648.25" y2="213" class="m-path bus-line"/>
+    </g>
+    <g class="m-node m-note" id="m4509ab__note__a0" data-role="annotation">
+      <text x="253" y="59" class="m-label t-label annotation-text" text-anchor="start">BACKEND-INFRASTRUKTUR</text>
+    </g>
+    <g class="m-node m-note" id="m4509ab__note__a1" data-role="annotation">
+      <text x="270" y="103" class="m-label t-label annotation-text" text-anchor="start">1. Push-Anfrage</text>
+    </g>
+    <g class="m-node m-note" id="m4509ab__note__a2" data-role="annotation">
+      <text x="261.5" y="147" class="m-label t-label annotation-text" text-anchor="start">(REST / HTTP API)</text>
+    </g>
+    <g class="m-node m-note" id="m4509ab__note__a3" data-role="annotation">
+      <text x="372" y="257" class="m-label t-label annotation-text" text-anchor="start">2. EINZIGE dauerhafte Verbindung</text>
+    </g>
+  </g>
+</svg>
