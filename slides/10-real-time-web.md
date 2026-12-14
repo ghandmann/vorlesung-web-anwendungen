@@ -207,7 +207,7 @@ Origin: http://localhost:3000
 # WebSockets: Switching Protocols Response
 - Wird vom Server zum Client geschickt
 
-```
+```http
 HTTP/1.1 101 Switching Protocols
 Server: Apache-Coyote/1.1
 Upgrade: websocket
